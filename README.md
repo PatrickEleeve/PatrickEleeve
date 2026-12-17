@@ -1,57 +1,52 @@
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Patrick%20Pan&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=MSFE%20%40%20UIUC&descAlignY=58&descSize=20&section=header&animation=fadeIn" alt="Patrick Pan" />
-</p>
+# Patrick Pan
 
-<p align="center">
-  <img src="https://img.shields.io/badge/UIUC-MS_Financial_Engineering-13294B?style=flat-square&labelColor=E84A27" alt="UIUC MSFE" />
-  <img src="https://img.shields.io/badge/NYU_Shanghai-Computer_Science-57068C?style=flat-square&labelColor=330662" alt="NYU Shanghai Computer Science" />
-  <img src="https://img.shields.io/badge/Open_to-Infra_%7C_QD_%7C_QR_%7C_QT-2c5364?style=flat-square" alt="Open to Infra, QD, QR, QT" />
-  <a href="mailto:lp29@illinois.edu"><img src="https://img.shields.io/badge/lp29@illinois.edu-0f2027?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+**MS in Financial Engineering · UIUC** &nbsp; / &nbsp; Computer Science · NYU Shanghai &nbsp; / &nbsp; [lp29@illinois.edu](mailto:lp29@illinois.edu)
 
-I’m Patrick, an MS in Financial Engineering student at UIUC with a computer science background from NYU Shanghai. I build tools for distributed AI and quantitative research. In both fields, I start by asking **how someone else can check the result.**
+## Towards Self-Improving Decentralized LLM Swarms with Latent Reasoning and Cross-Model Communication
 
-### Selected public projects
+Can a swarm of language models learn to work together without a central coordinator, even when its members reason and communicate without words?
 
-#### [Syngrad](https://github.com/PatrickEleeve/Syngrad) · Distributed computing
+<img src="./research.svg" width="100%" alt="Three research directions — coordinate as a swarm, reason in latent space, and communicate across models" />
 
-Can a reviewer verify a training step without repeating the entire run? Syngrad’s five-minute demo shows how to replay a step and check the outcome. The v0.5.0 release candidate is experimental, with rewards paused on the testnet candidate.
+### 01 &nbsp; Swarm self-organization
 
-#### [Swarm Autopsy](https://github.com/PatrickEleeve/swarm-autopsy) · Multi-agent debugging
+When several tasks depend on one another, each agent has to decide what to tackle next. We use reinforcement learning to study how agents learn to divide the work from local information alone. As the swarm grows, we measure how much of the overall task graph they complete together.
 
-When a handoff fails, which actions led up to it? The first release includes an interactive report from a 1,024-agent run. Each finding cites the original log, and a verifier checks the quoted text against the exact lines before it appears in the report.
+### 02 &nbsp; Recursive self-improvement for latent reasoning
 
-#### [LLM Financial Calibration](https://github.com/PatrickEleeve/llm-financial-calibration) · Quantitative research
+Can a language model improve the way it thinks without writing out intermediate steps? We study how models learn to refine their internal representations, when they decide to stop, and whether the reasoning skills they develop transfer to unfamiliar tasks.
 
-How often is a model right when it says it’s confident about a financial figure? This study checks answers against SEC filings and compares confidence with accuracy across filing periods, with and without web search. The repository includes scored answers and scripts to reproduce the analysis.
+### 03 &nbsp; Helios · Cross-model latent communication
 
-#### [MAPEval](https://github.com/PatrickEleeve/mapeval) · Trading systems
+Different models can represent the same idea in different ways. In **Plato’s Key**, we study whether one model can use another’s internal representations directly. In controlled classification experiments, recipient models have used these representations to make predictions. The next question is whether this works during collaboration.
 
-I use MAPEval to test LLM trading decisions in crypto futures markets. Start with a simulation, then switch to paper trading to see how the same strategy behaves with live prices and simulated fills.
+> **Next experiment**  
+> Bring the three projects together and compare swarms that exchange text with swarms that share internal representations. As the swarm grows, can agents complete more interdependent tasks while exchanging less information?
 
-#### [DSH Multi-Agent Orchestrator](https://github.com/PatrickEleeve/dsh-multi-agent-orchestrator) · Developer tools
+<details>
+<summary><strong>中文简介 · 去中心化大模型集群的自我改进</strong></summary>
 
-Version 1.9.0 adds a panel for read-only reviews. You can compare reviewers’ suggested fixes and see where they agree before changing any code.
+我在 UIUC 攻读金融工程硕士，本科就读于上海纽约大学计算机科学专业。我关注一个问题：如果没有中央调度，智能体能否在潜空间中推理、彼此通信，并在协作中持续改进？
 
-### Private projects
+**01　集群自组织**  
+面对一组有先后依赖关系的任务，每个智能体只能看到局部信息。我们用强化学习研究它们如何自主分工，并观察集群扩大后，整体任务完成率如何变化。
 
-| Project | Focus |
-| --- | --- |
-| FLChain | Collaborative training for federated learning |
-| loxeon-runtime | Checking software behavior against formal specifications |
-| Fleetroom | Managing coding agents across devices |
-| SpawnUI / aide | Developer interfaces that adapt to the task |
-| LocalWhisper | On-device transcription for macOS |
-| ResearchBT | Quantitative research and backtesting |
+**02　潜空间推理与递归自我改进**  
+我们研究模型能否在不写出中间步骤的情况下，学会反复改进内部表征、自主判断何时停止推理，并把学到的能力迁移到陌生任务上。
 
-### 🛠️ Tech stack
+**03　Helios · 跨模型潜空间通信**  
+不同模型表达同一个概念的方式可能不同。通过 Plato’s Key，我们在受控分类实验中观察到，接收模型可以直接利用另一模型的内部表征做出预测。接下来要验证的是，这种能力能否用于多智能体协作。
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,python,ts,cpp,swift,nodejs,tauri,docker,linux,sqlite,git,githubactions&perline=12" alt="Tech stack" />
-</p>
+**下一步**　把三个独立项目结合起来，比较文本通信与潜空间通信。随着集群规模扩大，智能体能否用更少的通信量完成更多相互依赖的任务？
+
+</details>
+
 ---
 
-### 📊 Activity
+**Other work** &nbsp; [Syngrad](https://github.com/PatrickEleeve/Syngrad) · Verifiable distributed computing &nbsp; / &nbsp; [MAPEval](https://github.com/PatrickEleeve/mapeval) · Trading simulation
+
+<details>
+<summary>GitHub activity</summary>
 
 <p align="center">
   <picture>
@@ -67,35 +62,4 @@ Version 1.9.0 adds a panel for read-only reviews. You can compare reviewers’ s
   </picture>
 </p>
 
----
-
-<details>
-<summary><b>🇨🇳 中文简介</b></summary>
-
-<br/>
-
-我在 UIUC 攻读金融工程硕士，本科就读于上海纽约大学计算机科学专业。求职方向包括基础设施、量化开发、量化研究和量化交易。
-
-我关注分布式 AI 和量化研究中的一个共同问题：**别人如何独立核验结果？**
-
-#### 公开项目
-
-| 项目 | 近期进展 |
-| --- | --- |
-| [Syngrad](https://github.com/PatrickEleeve/Syngrad) | 五分钟演示展示了如何重放并核验单个训练步骤。v0.5.0 仍处于实验性候选发布阶段，测试网候选版本已暂停奖励。 |
-| [Swarm Autopsy](https://github.com/PatrickEleeve/swarm-autopsy) | 首版提供了 1,024 个智能体协作的交互式复盘报告。工具会逐行核对引用的日志原文，帮助定位任务交接失败的原因。 |
-| [LLM Financial Calibration](https://github.com/PatrickEleeve/llm-financial-calibration) | 以 SEC 财报为依据，比较模型的自报置信度与实际准确率，考察报告期和联网搜索的影响。已公开评分结果和复现脚本。 |
-| [MAPEval](https://github.com/PatrickEleeve/mapeval) | 支持在模拟环境中测试大模型的加密货币期货交易决策，也可以接入实时行情并模拟成交。 |
-| [DSH Multi-Agent Orchestrator](https://github.com/PatrickEleeve/dsh-multi-agent-orchestrator) | 1.9.0 版新增只读审查视图，方便对照不同审查者的修改建议，找出双方都指出的问题。 |
-
-#### 未开源项目
-
-- **FLChain** 关注联邦学习协作训练，**loxeon-runtime** 关注软件行为验证。
-- **Fleetroom** 用于跨设备管理编程智能体，**SpawnUI / aide** 探索随任务变化的开发界面。
-- **LocalWhisper** 提供 macOS 本地语音转写，**ResearchBT** 用于量化研究与回测。
-
 </details>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f2027,50:203a43,100:2c5364&section=footer" alt="" />
-</p>
