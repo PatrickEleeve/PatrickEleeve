@@ -3,109 +3,52 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/PatrickEleeve">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=3A9BC9&center=true&vCenter=true&width=600&lines=Infra+%C2%B7+Quant+Dev+%C2%B7+Quant+Research+%C2%B7+Quant+Trading;Consensus+%26+audit+protocols+in+Rust;Runtimes+checked+against+TLA%2B+specs;Trading+engines+with+hard+safety+rails" alt="Typing SVG" />
-  </a>
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/UIUC-MS_Financial_Engineering-13294B?style=flat-square&labelColor=E84A27" alt="UIUC MSFE" />
   <img src="https://img.shields.io/badge/NYU_Shanghai-Computer_Science-57068C?style=flat-square&labelColor=330662" alt="NYU Shanghai Computer Science" />
   <img src="https://img.shields.io/badge/Open_to-Infra_%7C_QD_%7C_QR_%7C_QT-2c5364?style=flat-square" alt="Open to Infra, QD, QR, QT" />
   <a href="mailto:lp29@illinois.edu"><img src="https://img.shields.io/badge/lp29@illinois.edu-0f2027?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
----
+I’m Patrick, an MS in Financial Engineering student at UIUC with a computer science background from NYU Shanghai. I build tools for distributed AI and quantitative research. In both fields, I start by asking **how someone else can check the result.**
 
-### 🧭 About
+### Selected public projects
 
-I build systems where correctness has to be provable, or at least checkable: consensus and audit protocols, formally specified runtimes, and trading engines with hard safety rails.
+#### [Syngrad](https://github.com/PatrickEleeve/Syngrad) · Distributed computing
+
+Can a reviewer verify a training step without repeating the entire run? Syngrad’s five-minute demo shows how to replay a step and check the outcome. The v0.5.0 release candidate is experimental, with rewards paused on the testnet candidate.
+
+#### [Swarm Autopsy](https://github.com/PatrickEleeve/swarm-autopsy) · Multi-agent debugging
+
+When a handoff fails, which actions led up to it? The first release includes an interactive report from a 1,024-agent run. Each finding cites the original log, and a verifier checks the quoted text against the exact lines before it appears in the report.
+
+#### [LLM Financial Calibration](https://github.com/PatrickEleeve/llm-financial-calibration) · Quantitative research
+
+How often is a model right when it says it’s confident about a financial figure? This study checks answers against SEC filings and compares confidence with accuracy across filing periods, with and without web search. The repository includes scored answers and scripts to reproduce the analysis.
+
+#### [MAPEval](https://github.com/PatrickEleeve/mapeval) · Trading systems
+
+I use MAPEval to test LLM trading decisions in crypto futures markets. Start with a simulation, then switch to paper trading to see how the same strategy behaves with live prices and simulated fills.
+
+#### [DSH Multi-Agent Orchestrator](https://github.com/PatrickEleeve/dsh-multi-agent-orchestrator) · Developer tools
+
+Version 1.9.0 adds a panel for read-only reviews. You can compare reviewers’ suggested fixes and see where they agree before changing any code.
+
+### Private projects
+
+| Project | Focus |
+| --- | --- |
+| FLChain | Collaborative training for federated learning |
+| loxeon-runtime | Checking software behavior against formal specifications |
+| Fleetroom | Managing coding agents across devices |
+| SpawnUI / aide | Developer interfaces that adapt to the task |
+| LocalWhisper | On-device transcription for macOS |
+| ResearchBT | Quantitative research and backtesting |
 
 ### 🛠️ Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=rust,python,ts,cpp,swift,nodejs,tauri,docker,linux,sqlite,git,githubactions&perline=12" alt="Tech stack" />
 </p>
-<p align="center">
-  <img src="https://img.shields.io/badge/TLA%2B-formal_specs-4B5563?style=flat-square" />
-  <img src="https://img.shields.io/badge/Substrate-blockchain-4B5563?style=flat-square" />
-  <img src="https://img.shields.io/badge/gRPC-services-4B5563?style=flat-square" />
-  <img src="https://img.shields.io/badge/PyO3-Rust%E2%86%94Python-4B5563?style=flat-square" />
-</p>
-
----
-
-### 🚀 Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### ⛓️ FLChain
-**Decentralized compute network for federated-learning training**
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Substrate](https://img.shields.io/badge/Substrate-4B5563?style=flat-square) ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
-
-- Substrate chain (Aura + GRANDPA, DPoS-elected authorities) with a separate FL proof-of-work path
-- Contribution commitments, sampled committee audits, escrow-backed reward settlement
-- Verifiable secret sharing over rings + RSA-group integer commitments in Rust, exposed to Python via PyO3
-- Masked vector aggregation with threshold unmasking for dropout recovery
-
-</td>
-<td width="50%" valign="top">
-
-#### 📐 loxeon-runtime
-**Rust runtime that refines a formally verified TLA+ spec**
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![TLA+](https://img.shields.io/badge/TLA%2B-4B5563?style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=flat-square)
-
-- Kernel transition steps as pure functions
-- Single sequencer with an SQLite WAL log and hash-checked replay
-- Runtime traces checked against the spec's Init / Next / invariants
-- Mutant campaign proves the checks actually catch injected bugs
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🛰️ Fleetroom
-**One control plane for coding agents across laptop, Mac mini and cloud VMs**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white) ![tmux](https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white)
-
-- Daemon drives native terminal sessions through tmux
-- Web, desktop (Tauri) and phone clients
-- Multi-host over Tailscale: QR pairing, automatic TLS, encrypted web push
-- Windows support through WSL2
-
-</td>
-<td width="50%" valign="top">
-
-#### 📈 [MAPEval](https://github.com/PatrickEleeve/mapeval)
-**LLM-driven crypto futures trading research engine**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Binance](https://img.shields.io/badge/Binance_Futures-F0B90B?style=flat-square&logo=binance&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-- Simulation → paper → live modes sharing one execution path
-- Kill switch, read-only guard, confirmation phrases, position reconciliation, audit log
-- Token-protected monitoring API
-- Deterministic offline backtest replay; CI on Python 3.10–3.12 with coverage gating
-
-</td>
-</tr>
-</table>
-
-<p align="center"><sub>🔒 FLChain, loxeon-runtime and Fleetroom are private — code walkthrough or demo available on request.</sub></p>
-
-#### 🧪 Also building
-
-| Project | What it is |
-|---|---|
-| **SpawnUI / aide** | Developer tools whose UI is generated from the task context |
-| **LocalWhisper** | Native macOS (Swift) on-device speech recognition and transcription |
-| **ResearchBT** | Point-in-time research and daily backtesting framework (UIUC MSFE × Context Analytics practicum) |
-
 ---
 
 ### 📊 Activity
@@ -131,18 +74,25 @@ I build systems where correctness has to be provable, or at least checkable: con
 
 <br/>
 
-UIUC 金融工程硕士在读，本科 NYU Shanghai 计算机科学，求职方向：**Infra / 量化开发（QD）/ 量化研究（QR）/ 量化交易（QT）**。
+我在 UIUC 攻读金融工程硕士，本科就读于上海纽约大学计算机科学专业。求职方向包括基础设施、量化开发、量化研究和量化交易。
 
-关注需要可验证正确性的系统：共识与审计协议、形式化规约驱动的运行时、带严格风控的交易引擎。
+我关注分布式 AI 和量化研究中的一个共同问题：**别人如何独立核验结果？**
 
-| 项目 | 简介 |
-|---|---|
-| ⛓️ **FLChain** 🔒 | 面向联邦学习训练的去中心化算力网络。Substrate（Aura + GRANDPA，DPoS 选举验证人）+ 独立 FL-PoW 路径：贡献承诺、抽样委员会审计、托管奖励结算；Rust 实现环上可验证秘密共享与 RSA 群整数承诺，经 PyO3 供 Python 调用 |
-| 📐 **loxeon-runtime** 🔒 | 对已形式化验证的 TLA+ 规约做精化实现的 Rust 运行时。纯函数内核、单序列器 + SQLite WAL 日志与哈希校验回放、运行轨迹逐条对照规约检查、变异测试验证检查有效 |
-| 🛰️ **Fleetroom** 🔒 | 统一管理本机、Mac mini、云主机上的 coding agent。tmux 驱动原生终端，网页 / 桌面（Tauri）/ 手机三端；Tailscale 多主机互联、扫码配对、自动 TLS 与加密推送 |
-| 📈 **[MAPEval](https://github.com/PatrickEleeve/mapeval)** | LLM 驱动的加密货币期货交易研究引擎。模拟 / 纸面 / 实盘共用同一执行路径；熔断开关、只读保护、确认短语、持仓对账、审计日志 |
+#### 公开项目
 
-<sub>🔒 私有仓库，可应邀演示或讲解代码。</sub>
+| 项目 | 近期进展 |
+| --- | --- |
+| [Syngrad](https://github.com/PatrickEleeve/Syngrad) | 五分钟演示展示了如何重放并核验单个训练步骤。v0.5.0 仍处于实验性候选发布阶段，测试网候选版本已暂停奖励。 |
+| [Swarm Autopsy](https://github.com/PatrickEleeve/swarm-autopsy) | 首版提供了 1,024 个智能体协作的交互式复盘报告。工具会逐行核对引用的日志原文，帮助定位任务交接失败的原因。 |
+| [LLM Financial Calibration](https://github.com/PatrickEleeve/llm-financial-calibration) | 以 SEC 财报为依据，比较模型的自报置信度与实际准确率，考察报告期和联网搜索的影响。已公开评分结果和复现脚本。 |
+| [MAPEval](https://github.com/PatrickEleeve/mapeval) | 支持在模拟环境中测试大模型的加密货币期货交易决策，也可以接入实时行情并模拟成交。 |
+| [DSH Multi-Agent Orchestrator](https://github.com/PatrickEleeve/dsh-multi-agent-orchestrator) | 1.9.0 版新增只读审查视图，方便对照不同审查者的修改建议，找出双方都指出的问题。 |
+
+#### 未开源项目
+
+- **FLChain** 关注联邦学习协作训练，**loxeon-runtime** 关注软件行为验证。
+- **Fleetroom** 用于跨设备管理编程智能体，**SpawnUI / aide** 探索随任务变化的开发界面。
+- **LocalWhisper** 提供 macOS 本地语音转写，**ResearchBT** 用于量化研究与回测。
 
 </details>
 
