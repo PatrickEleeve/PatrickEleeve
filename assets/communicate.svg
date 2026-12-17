@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="164" viewBox="0 0 280 164">
+<title>03 · Communicate</title>
+<defs>
+<radialGradient id="light" cx=".5" cy=".4" r=".75"><stop stop-color="#473874"/><stop offset="1" stop-color="#0f2027"/></radialGradient>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#d8edff" opacity=".16"/></pattern>
+<linearGradient id="wave"><stop stop-color="#62f5d5"/><stop offset="1" stop-color="#c7aaff"/></linearGradient>
+</defs>
+<rect width="280" height="164" rx="14" fill="url(#light)"/>
+<rect width="280" height="164" rx="14" fill="url(#grid)"/>
+<path d="M68 27C141 27 139 45 212 45" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="31" y="24.5" width="31" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="27" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="42.5" width="33" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="45" r="2.8" fill="#f6ffff"/>
+<path d="M68 36C141 36 139 90 212 90" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="41" y="33.5" width="21" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="36" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="87.5" width="35" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="90" r="2.8" fill="#f6ffff"/>
+<path d="M68 45C141 45 139 54 212 54" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="50" y="42.5" width="12" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="45" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="51.5" width="30" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="54" r="2.8" fill="#f6ffff"/>
+<path d="M68 54C141 54 139 99 212 99" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="37" y="51.5" width="25" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="54" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="96.5" width="19" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="99" r="2.8" fill="#f6ffff"/>
+<path d="M68 63C141 63 139 63 212 63" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="29" y="60.5" width="33" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="63" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="60.5" width="14" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="63" r="2.8" fill="#f6ffff"/>
+<path d="M68 72C141 72 139 27 212 27" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="27" y="69.5" width="35" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="72" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="24.5" width="26" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="27" r="2.8" fill="#f6ffff"/>
+<path d="M68 81C141 81 139 72 212 72" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="33" y="78.5" width="29" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="81" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="69.5" width="34" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="72" r="2.8" fill="#f6ffff"/>
+<path d="M68 90C141 90 139 36 212 36" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="43" y="87.5" width="19" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="90" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="33.5" width="34" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="36" r="2.8" fill="#f6ffff"/>
+<path d="M68 99C141 99 139 81 212 81" stroke="url(#wave)" stroke-width="1.6" fill="none" opacity=".85"/>
+<rect x="47" y="96.5" width="15" height="5" rx="2.5" fill="#62f5d5" opacity=".8"/><circle cx="68" cy="99" r="2.8" fill="#f6ffff"/>
+<rect x="218" y="78.5" width="28" height="5" rx="2.5" fill="#c7aaff" opacity=".8"/><circle cx="212" cy="81" r="2.8" fill="#f6ffff"/>
+<path d="M26 121H254" stroke="#c7aaff" opacity=".35"/>
+<text x="140" y="148" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" font-weight="700" letter-spacing="1.6" fill="#f3fbff"><tspan fill="#c7aaff">03  /  </tspan>COMMUNICATE</text>
+</svg>

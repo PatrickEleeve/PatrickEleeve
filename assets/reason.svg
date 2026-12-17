@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="164" viewBox="0 0 280 164">
+<title>02 · Reason</title>
+<defs>
+<radialGradient id="light" cx=".5" cy=".4" r=".75"><stop stop-color="#184776"/><stop offset="1" stop-color="#0f2027"/></radialGradient>
+<pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#d8edff" opacity=".16"/></pattern>
+<linearGradient id="wave"><stop stop-color="#62f5d5"/><stop offset="1" stop-color="#75c7ff"/></linearGradient>
+</defs>
+<rect width="280" height="164" rx="14" fill="url(#light)"/>
+<rect width="280" height="164" rx="14" fill="url(#grid)"/>
+<ellipse cx="140" cy="63" rx="88" ry="12" transform="rotate(-26 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.4"/>
+<ellipse cx="140" cy="63" rx="85" ry="14.65" transform="rotate(-22 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.4"/>
+<ellipse cx="140" cy="63" rx="82" ry="17.3" transform="rotate(-18 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.5"/>
+<ellipse cx="140" cy="63" rx="79" ry="19.95" transform="rotate(-14 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.5"/>
+<ellipse cx="140" cy="63" rx="76" ry="22.6" transform="rotate(-10 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.6"/>
+<ellipse cx="140" cy="63" rx="73" ry="25.25" transform="rotate(-6 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.6"/>
+<ellipse cx="140" cy="63" rx="70" ry="27.9" transform="rotate(-2 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.7"/>
+<ellipse cx="140" cy="63" rx="67" ry="30.55" transform="rotate(2 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.7"/>
+<ellipse cx="140" cy="63" rx="64" ry="33.2" transform="rotate(6 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.7"/>
+<ellipse cx="140" cy="63" rx="61" ry="35.849999999999994" transform="rotate(10 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.8"/>
+<ellipse cx="140" cy="63" rx="58" ry="38.5" transform="rotate(14 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.8"/>
+<ellipse cx="140" cy="63" rx="55" ry="41.15" transform="rotate(18 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.9"/>
+<ellipse cx="140" cy="63" rx="52" ry="43.8" transform="rotate(22 140 63)" fill="none" stroke="#75c7ff" stroke-width="1.7" opacity="0.9"/>
+<circle cx="61" cy="101.5" r="8" fill="#75c7ff" opacity=".14"/><circle cx="61" cy="101.5" r="4" fill="#efffff"/>
+<circle cx="140" cy="63" r="10" fill="#75c7ff" opacity=".14"/><circle cx="140" cy="63" r="5" fill="#efffff"/>
+<circle cx="189" cy="82" r="6" fill="#75c7ff" opacity=".14"/><circle cx="189" cy="82" r="3" fill="#75c7ff"/>
+<path d="M26 121H254" stroke="#75c7ff" opacity=".35"/>
+<text x="140" y="148" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" font-weight="700" letter-spacing="1.6" fill="#f3fbff"><tspan fill="#75c7ff">02  /  </tspan>REASON</text>
+</svg>

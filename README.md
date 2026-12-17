@@ -1,27 +1,61 @@
-# Patrick Pan
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0f2027,50:203a43,100:2c5364&text=Patrick%20Pan&fontColor=ffffff&fontSize=56&fontAlignY=36&desc=MSFE%20%40%20UIUC&descAlignY=58&descSize=20&section=header&animation=fadeIn" alt="Patrick Pan" />
+</p>
 
-**MS in Financial Engineering · UIUC** &nbsp; / &nbsp; Computer Science · NYU Shanghai &nbsp; / &nbsp; [lp29@illinois.edu](mailto:lp29@illinois.edu)
+<p align="center">
+  <a href="https://github.com/PatrickEleeve">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=3A9BC9&center=true&vCenter=true&width=600&lines=Decentralized+LLM+Swarms;Reinforcement+Learning+for+Coordination;Recursive+Self-Improvement;Cross-Model+Latent+Communication" alt="Decentralized LLM swarms, latent reasoning and cross-model communication" />
+  </a>
+</p>
 
-## Towards Self-Improving Decentralized LLM Swarms with Latent Reasoning and Cross-Model Communication
+<p align="center">
+  <img src="https://img.shields.io/badge/UIUC-MS_Financial_Engineering-13294B?style=flat-square&labelColor=E84A27" alt="UIUC MSFE" />
+  <img src="https://img.shields.io/badge/NYU_Shanghai-Computer_Science-57068C?style=flat-square&labelColor=330662" alt="NYU Shanghai Computer Science" />
+  <img src="https://img.shields.io/badge/Open_to-Infra_%7C_QD_%7C_QR_%7C_QT-2c5364?style=flat-square" alt="Open to Infra, QD, QR, QT" />
+  <a href="mailto:lp29@illinois.edu"><img src="https://img.shields.io/badge/lp29@illinois.edu-0f2027?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-Can a swarm of language models learn to work together without a central coordinator, even when its members reason and communicate without words?
+---
 
-<img src="./research.svg" width="100%" alt="Three research directions — coordinate as a swarm, reason in latent space, and communicate across models" />
+## 🧭 Self-Improving Decentralized LLM Swarms
 
-### 01 &nbsp; Swarm self-organization
+My research connects three projects at different scales, from how a **swarm coordinates** to how a **single model reasons** and how **different models communicate**.
 
-When several tasks depend on one another, each agent has to decide what to tackle next. We use reinforcement learning to study how agents learn to divide the work from local information alone. As the swarm grows, we measure how much of the overall task graph they complete together.
+<table>
+<tr>
+<td width="28%" align="center" valign="middle"><img src="assets/coordinate.svg" width="100%" alt="01 · Coordinate" /></td>
+<td valign="middle">
 
-### 02 &nbsp; Recursive self-improvement for latent reasoning
+### Swarm Self-Organization
 
-Can a language model improve the way it thinks without writing out intermediate steps? We study how models learn to refine their internal representations, when they decide to stop, and whether the reasoning skills they develop transfer to unfamiliar tasks.
+How do agents divide up work when each sees only part of the task? We train agents with **reinforcement learning** to coordinate without a central planner, then measure how many interdependent tasks they complete as the swarm grows.
 
-### 03 &nbsp; Helios · Cross-model latent communication
+</td>
+</tr>
+<tr>
+<td width="28%" align="center" valign="middle"><img src="assets/reason.svg" width="100%" alt="02 · Reason" /></td>
+<td valign="middle">
 
-Different models can represent the same idea in different ways. In **Plato’s Key**, we study whether one model can use another’s internal representations directly. In controlled classification experiments, recipient models have used these representations to make predictions. The next question is whether this works during collaboration.
+### Latent Reasoning · Recursive Self-Improvement
 
-> **Next experiment**  
-> Bring the three projects together and compare swarms that exchange text with swarms that share internal representations. As the swarm grows, can agents complete more interdependent tasks while exchanging less information?
+Can a model improve its own reasoning without writing out intermediate steps? We study how it refines its **internal representations**, decides when to stop, and transfers these skills to new tasks.
+
+</td>
+</tr>
+<tr>
+<td width="28%" align="center" valign="middle"><img src="assets/communicate.svg" width="100%" alt="03 · Communicate" /></td>
+<td valign="middle">
+
+### Helios · Cross-Model Communication
+
+Can two models communicate without exchanging text? In controlled classification experiments with **Plato’s Key**, one model used another’s hidden states to make predictions.
+
+</td>
+</tr>
+</table>
+
+> **Where the projects meet**  
+> As a swarm grows, can agents solve more interdependent tasks with less communication by exchanging internal representations instead of text?
 
 <details>
 <summary><strong>中文简介 · 去中心化大模型集群的自我改进</strong></summary>
@@ -43,10 +77,25 @@ Different models can represent the same idea in different ways. In **Plato’s K
 
 ---
 
-**Other work** &nbsp; [Syngrad](https://github.com/PatrickEleeve/Syngrad) · Verifiable distributed computing &nbsp; / &nbsp; [MAPEval](https://github.com/PatrickEleeve/mapeval) · Trading simulation
+### 🚀 Other projects
 
-<details>
-<summary>GitHub activity</summary>
+[**Syngrad**](https://github.com/PatrickEleeve/Syngrad) · Verifiable distributed computing &nbsp; &nbsp; [**MAPEval**](https://github.com/PatrickEleeve/mapeval) · Trading simulation
+
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,python,ts,cpp,swift,nodejs,tauri,docker,linux,sqlite,git,githubactions&perline=12" alt="Rust, Python, TypeScript, C++, Swift, Node.js, Tauri, Docker, Linux, SQLite, Git and GitHub Actions" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TLA%2B-formal_specs-4B5563?style=flat-square" />
+  <img src="https://img.shields.io/badge/Substrate-blockchain-4B5563?style=flat-square" />
+  <img src="https://img.shields.io/badge/gRPC-services-4B5563?style=flat-square" />
+  <img src="https://img.shields.io/badge/PyO3-Rust%E2%86%94Python-4B5563?style=flat-square" />
+</p>
+
+---
+
+### 📊 Activity
 
 <p align="center">
   <picture>
@@ -62,4 +111,9 @@ Different models can represent the same idea in different ways. In **Plato’s K
   </picture>
 </p>
 
-</details>
+---
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:0f2027,50:203a43,100:2c5364&section=footer" alt="" />
+</p>
+
